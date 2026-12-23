@@ -67,7 +67,7 @@ public sealed partial class BlueprintSystem
                             list.Add(new BlueprintMaterial(name, material.Amount));
                             break;
                         case ArbitraryInsertConstructionGraphStep insert when !string.IsNullOrEmpty(insert.Name):
-                            list.Add(new BlueprintMaterial(Loc.GetString(insert.Name), 1));
+                            list.Add(new BlueprintMaterial(Loc.GetString(insert.Name), insert.Amount));
                             break;
                     }
                 }
